@@ -28,7 +28,7 @@ const STRAINS: Record<StrainKey, { name: string; blurb: string }> = {
   Phaelo: { name: "Phaeodactylum triconutum", blurb: "Community energizer." },
   Chlorella: { name: "Chlorella sorokiniana", blurb: "Resilient scaler." },
   Botryococcus: { name: "Botryococcus braunii", blurb: "Thrives under constraints." },
-  Thermo: { name: "Themosynechococcus vestitus", blurb: "Thrives under constraints." },
+  Thermo: { name: "Thermosynechococcus vestitus", blurb: "Thrives under constraints." },
 };
 
 const QUESTIONS: Question[] = [

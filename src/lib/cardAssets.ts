@@ -32,6 +32,7 @@ const NAME_TO_BASE: Record<string, BaseKey> = {
   "thermosynechococcus vestitus": "thermo",
   "thermosynechococcus vestius": "thermo",
   "thermosynechococcus vestitus ": "thermo",
+  "Thermosynechococcus vestitus": "thermo",
 };
 
 function normalize(s: string) {
